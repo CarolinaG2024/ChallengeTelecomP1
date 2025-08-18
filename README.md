@@ -1,6 +1,6 @@
 <h1 align="center">Challenge TelecomX Parte 1</h1>
 
-![Portada Readme](https://github.com/user-attachments/assets/cfca95a3-dfdd-4eaa-b6d0-0105a1c1efa3)
+![Portada Readme](https://github.com/user-attachments/assets/88e42150-dab0-433d-915a-8c976d7ccd2c)
 
 
 ## :loudspeaker: Estado del Proyecto
@@ -52,7 +52,7 @@ Este proyecto es un Notebook que solo requiere un navegador moderno, como:
 - ✅ Mozilla Firefox
 - ✅ Microsoft Edge
 
-Y contar con una cuenta de GoogleColab, desde donde se ejecutará Python, Pandas, Matplot.
+Y contar con una cuenta de GoogleColab, desde donde se ejecutará Python, JSON, Pandas, Matplot, Plotly.
 
 --
 
@@ -95,7 +95,8 @@ El proyecto tiene la siguiente organización:
 ## :unlock: Abrir y Ejecutar
 Para abrir y ejecutar el proyecto, utilizamos GoogleColab desargando las diferentes librerias y preparando el DataFrame.
 
-![Abrir en GoogleColab]([https://github.com/user-attachments/assets/a1c623bc-9f07-438a-bf82-cf22fc7984b1](https://github.com/user-attachments/assets/f4c44ff5-7723-469a-9b13-40dc9bacace5))
+![Abrir en GoogleColab](https://github.com/user-attachments/assets/e321f6ce-83db-4d18-89b9-401b3cc89edc)
+
 
 :one: Cómo Usar el Notebook
 
@@ -129,12 +130,13 @@ Para abrir y ejecutar el proyecto, utilizamos GoogleColab desargando las diferen
 ## :computer: Tecnología utilizada
 - `Funcionalidad`: Google Colab | Python | JSON
 
-![GoogleColab_muestra]([https://github.com/user-attachments/assets/416482d6-6726-4c63-b0bd-1244c178fc3b](https://github.com/user-attachments/assets/7e9bd7ce-3bb7-4fbc-b547-6b19d76df3fd))
+![GoogleColab_muestra](https://github.com/user-attachments/assets/81fe2a84-1c09-471b-be0b-d9f56db983ee)
+
 
 
  - `Estilo`: Pandas | MatPlot | Plotly
 
-![Plot graficos_muestra]([https://github.com/user-attachments/assets/ed445dfc-9a43-4398-ac7a-ddc98249d66a](https://github.com/user-attachments/assets/1eb7a6d0-01eb-40f3-89d1-df06ec3a83d4))
+![Plot graficos_muestra](https://github.com/user-attachments/assets/8a637e3f-4606-4fb6-bcde-c1ead3358ccc)
 
 
  - `Tools`: Octocat, Canva, Repositorios GitHub, Shields.io
