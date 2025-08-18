@@ -76,17 +76,16 @@ Extraer el archivo ZIP en tu computadora.
 
 El proyecto tiene la siguiente organización:
 
-![Estructura del proyecto](https://github.com/user-attachments/assets/db217d09-4973-4f55-b937-7ba310f58c04)
+![Estructura del proyecto](https://github.com/user-attachments/assets/d16fb22c-acad-4806-9549-ca62a1264f79)
 
 --
 
+
 :four: Ejecutar el Notebook en GitHub
 
-- `Paso 1`: Abrir el repositorio Allura Challenge.
+- `Paso 1`: Abrir el repositorio ChallengeTelecomP1.
 
-- `Paso 2`: Abrir la carpeta challenge1-data-science-latam-main
-
-- `Paso 3`: Hacer doble clic en AluraStoreLatam.ipynb.
+- `Paso 2`: Hacer doble clic en ChallengeTelecomP1.ipynb.
 
 - `Paso 4`: Se abrirá en el navegador automáticamente.
 
@@ -100,11 +99,9 @@ Para abrir y ejecutar el proyecto, utilizamos GoogleColab desargando las diferen
 
 :one: Cómo Usar el Notebook
 
-- ✅ Abre el archivo AluraStoreLatam.ipynb en Google Colab.
-  
-- ✅ Asegúrate de tener acceso a los enlaces de los CSV (url, url2, etc.).
+- ✅ Asegúrate de tener acceso a los enlaces del API (url JSON).
 
-- ✅ Ejecuta las celdas en orden para: 1) Cargar los datos, 2) Procesarlos y agruparlos, 3) Generar los gráficos, 4) Mostrar conclusiones y recomendaciones.
+- ✅ Ejecuta las celdas en orden.
 
 --
 
