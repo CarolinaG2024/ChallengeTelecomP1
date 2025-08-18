@@ -1,7 +1,7 @@
 <h1 align="center">Challenge TelecomX Parte 1</h1>
 
-![Portada Readme](<img width="1093" height="605" alt="image" src="https://github.com/user-attachments/assets/545398cc-bf5d-4335-b387-27cfd55eecbb" />
-)
+![Portada Readme](https://github.com/user-attachments/assets/cfca95a3-dfdd-4eaa-b6d0-0105a1c1efa3)
+
 
 ## :loudspeaker: Estado del Proyecto
 <h4 align="center">
@@ -17,13 +17,7 @@ Este proyecto fue desarrollado como parte del reto de ciencia de datos de Alura 
 El desafío ha sido recopilar, procesar y analizar los datos, utilizando Python y sus principales bibliotecas para extraer información valiosa. A partir del análisis, el equipo de Data Science puede avanzar en modelos predictivos y desarrollar estrategias para reducir la evasión.
 
 🎯 Propósito del Análisis
-El análisis permite tomar una decisión informada y estratégica respecto al futuro de una de las tiendas, con el objetivo de evaluar el desempeño de las tiendas del Cliente a través de métricas clave como:
-
-1. Facturación total de cada tienda.
-2. Categorías más populares.
-3. Promedio de calificación de los clientes.
-4. Productos más y menos vendidos.
-5. Costo promedio del envío.
+El análisis permite formular hipótesis respaldadas con datos y análisis estadístico, para establecer posibles razones y estrategias para mitigar la evasión de clientes:
 
 📌 Conclusión
 El análisis exploratorio reveló que la evasión de clientes está fuertemente influenciada por el tipo de contrato, los cargos mensuales y el servicio de internet.
@@ -31,6 +25,15 @@ El análisis exploratorio reveló que la evasión de clientes está fuertemente 
 1. Vulnerabilidad del contrato mensual: Los clientes que eligen contratos a corto plazo son el segmento de mayor riesgo.
 2. Sensibilidad al costo: Los cargos mensuales son un factor determinante en la decisión del cliente de abandonar la compañía.
 3. Problemas en el servicio de fibra óptica: La alta tasa de churn en este segmento podría ser un indicador de insatisfacción relacionada con la calidad, la velocidad o la fiabilidad del servicio.
+
+Como recomendaciones:
+
+Basado en los hallazgos, se sugieren las siguientes acciones para mitigar el churn:
+
+1. Programas de fidelización: Ofrecer descuentos o beneficios a los clientes con contratos mensuales para incentivarlos a cambiarse a contratos de mayor duración.
+2. Análisis de rentabilidad: Evaluar la rentabilidad de los clientes con cargos mensuales elevados y ofrecer paquetes más atractivos para retenerlos.
+3. Auditoría del servicio: Realizar un estudio detallado sobre el servicio de fibra óptica para identificar y resolver los problemas subyacentes que generan insatisfacción en los clientes.
+4. Campaña de retención proactiva: Utilizar estos hallazgos para identificar a los clientes con un alto riesgo de churn y contactarlos con ofertas personalizadas antes de que decidan irse.
 
 ## :rotating_light: Funcionalidades del Proyecto
 - `Funcionalidad 1`: Importar y manipular datos desde una API de manera eficiente.
@@ -90,9 +93,9 @@ El proyecto tiene la siguiente organización:
 --
 
 ## :unlock: Abrir y Ejecutar
-Para abrir y ejecutar el proyecto, utilizamos GoogleColab importando el archivo fuente suministrado en el curso, desde la computadora o GitHub.
+Para abrir y ejecutar el proyecto, utilizamos GoogleColab desargando las diferentes librerias y preparando el DataFrame.
 
-![Abrir en GoogleColab](https://github.com/user-attachments/assets/a1c623bc-9f07-438a-bf82-cf22fc7984b1)
+![Abrir en GoogleColab]([https://github.com/user-attachments/assets/a1c623bc-9f07-438a-bf82-cf22fc7984b1](https://github.com/user-attachments/assets/f4c44ff5-7723-469a-9b13-40dc9bacace5))
 
 :one: Cómo Usar el Notebook
 
@@ -106,7 +109,7 @@ Para abrir y ejecutar el proyecto, utilizamos GoogleColab importando el archivo 
 
 💡 Personalización:
 
-- Para modificar estilos gráficos, utiliza librerias matplot
+- Para modificar estilos gráficos, utiliza librerias Matplot y Plotly
   
 - Para programar la lógica, ajusta código en Python.
 
@@ -115,32 +118,24 @@ Para abrir y ejecutar el proyecto, utilizamos GoogleColab importando el archivo 
 📊 Ejemplos de Gráficos e Insights
 - Gráfico de boxplot: Se analizó la relación entre el tipo de contrato y la tasa de churn. Los resultados demuestran que los clientes con contratos mensuales son significativamente más propensos a la evasión.
 
-  ![Grafico Barras](<img width="1733" height="622" alt="image" src="https://github.com/user-attachments/assets/713637fb-eb93-4120-a7f5-c9b15ab5f285" />
-)
+  ![Grafico Boxplot](https://github.com/user-attachments/assets/c34d82b0-64cd-4374-954b-eaf258176f1e)
 
- 
+
 - Gráficos de correlación: Permite analizar correlación estdistica entre variables numéricas.
 
-  ![Grafico barra horizontal](<img width="945" height="687" alt="image" src="https://github.com/user-attachments/assets/6447197a-8486-48ed-a07b-52469a12e3e0" />
-)
+  ![Matriz correlacione numerica](https://github.com/user-attachments/assets/73b6d489-b948-4486-9132-e6d0c949eae3)
 
-
-- Costo de Envío Promedio: Gráficos de pastel para comparar entre tiendas.
-
-    ![Grafico torta](https://github.com/user-attachments/assets/4923be3e-7c78-4e20-aa48-928ac100e103)
-
-✅ Insight clave: La Tienda 4 tiene el rendimiento más bajo en casi todos los aspectos analizados, lo que la convierte en la mejor opción para ser vendida.
-
---
 
 ## :computer: Tecnología utilizada
-- `Funcionalidad`: Google Colab | Python
+- `Funcionalidad`: Google Colab | Python | JSON
 
-![GoogleColab_muestra](https://github.com/user-attachments/assets/416482d6-6726-4c63-b0bd-1244c178fc3b)
+![GoogleColab_muestra]([https://github.com/user-attachments/assets/416482d6-6726-4c63-b0bd-1244c178fc3b](https://github.com/user-attachments/assets/7e9bd7ce-3bb7-4fbc-b547-6b19d76df3fd))
 
- - `Estilo`: Pandas | MatPlot
 
-![Plot graficos_muestra](https://github.com/user-attachments/assets/ed445dfc-9a43-4398-ac7a-ddc98249d66a)
+ - `Estilo`: Pandas | MatPlot | Plotly
+
+![Plot graficos_muestra]([https://github.com/user-attachments/assets/ed445dfc-9a43-4398-ac7a-ddc98249d66a](https://github.com/user-attachments/assets/1eb7a6d0-01eb-40f3-89d1-df06ec3a83d4))
+
 
  - `Tools`: Octocat, Canva, Repositorios GitHub, Shields.io
 
